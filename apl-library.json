@@ -1,0 +1,20 @@
+{
+  "name": "speech_recognition",
+  "package": "SpeechRecognition",
+  "version": "1.0.0",
+  "title": "مكتبة speech_recognition — التعرف على الكلام للغة APL",
+  "description": "التعرف على الكلام. كلمات عربية للغة APL تلف حزمة speech_recognition.",
+  "entry": "speech_recognition_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SpeechRecognition"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "speech_recognition"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-speech_recognition"
+}
