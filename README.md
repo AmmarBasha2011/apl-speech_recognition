@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة speech_recognition للغة APL
 
 التعرف على الكلام. كلمات عربية للغة APL تلف حزمة Python الحقيقية `speech_recognition`.
